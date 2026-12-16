@@ -3,7 +3,7 @@
 
 ---
 name: flypy_sogou
-version: 2026-12-15
+version: 2026-12-16
 sort: by_weight
 ...
 
@@ -210601,3 +210601,5 @@ sort: by_weight
 果宝特工	go bc te gs	100
 小汽车消费税政策	xn qi ie xn fw uv vg ce	100
 航天应急响应机制	hh tm yk ji xl yk ji vi	100
+光追	gl vv	100
+果宝特工	go bc te gs	100
